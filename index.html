@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ansharah Coder | Web Developer Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+   <link href="https://fonts.googleapis.com/css2?family=Syncopate:wght@400;700&family=Space+Grotesk:wght@300;500;700&family=Outfit:wght@400;800&display=swap" rel="stylesheet">
+</head>
+<body>
+   <div class="cursor-blur"></div>
+
+    <div class="main-card">
+        <header>
+            <div class="logo">ANSHARAH <span>CODER</span></div>
+            <nav>
+                <button onclick="showTab('home')" class="nav-btn active">Home</button>
+                <button onclick="showTab('about')" class="nav-btn">About</button>
+                <button onclick="showTab('work')" class="nav-btn">Work</button>
+            </nav>
+        </header>
+
+        <section id="home" class="tab-content active">
+            <div class="layout">
+                <div class="text-box">
+                    <h2 class="reveal-text">01. WELCOME</h2>
+                    <h1 class="main-heading">WEB <span class="shimmer">DEVELOPER</span></h1>
+                    <p>"As a Web Developer, I turn complex logic into clean, high-performance websites—specializing in modern web architecture and seamless digital experiences."</p>
+                    <button class="glow-btn">Let's Connect</button>
+                </div>
+                <div class="img-box">
+                    <img src="./images/Ansharahycoder.png" alt="Ansharah - Web Development Projects">
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="tab-content">
+            <div class="layout">
+                <div class="text-box">
+                    <h2 class="reveal-text">02. STORY</h2>
+                    <h1>I’m Ansharah — <span class="shimmer">A Web Developer.</span></h1>
+                    <p>"As an emerging Web Developer, I am currently engineering high-impact digital solutions. My portfolio reflects a journey of rigorous technical exploration and continuous learning. From mastering core programming logic to building responsive web structures,</p>
+                    <p>I focus on writing clean, scalable code. Every project and practical assignment I build is treated with a professional mindset—optimized for speed, accessibility, and user experience."</p>
+                   <div class="stats">
+                        <div class="stat-item"><strong>90%</strong><span>Curiosity</span></div>
+                        <div class="stat-item"><strong>100%</strong><span>Dedication</span></div>
+                    </div>
+                </div>
+                <div class="img-box">
+                    <img src="./images/developer.png" alt="Ansharah About">
+                </div>
+            </div>
+        </section>
+
+        <section id="work" class="tab-content">
+            <div class="layout">
+                <div class="text-box">
+                    <h2 class="reveal-text">03. ARCHIVE</h2>
+                    <h1>Latest <span class="shimmer">Launch.</span></h1>
+                    <p>"Currently engineering high-impact digital solutions. My portfolio is a mix of academic excellence and real-world technical exploration. From mastering CIT fundamentals to building responsive web structures, 
+             I focus on writing clean, scalable code</p><p>Every assignment I complete is treated as a professional project—optimized for speed, accessibility, and user experience."</p>
+                    <ul class="tag-list">
+                        <li>#SocialStrategy</li>
+                        <li>#WebDev</li>
+                        <li>#Marketing</li>
+                    </ul>
+                </div>
+                <div class="img-box">
+                    <img src="./images/mywork.jpg" alt="Ansharah Work">
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <script>
+        function showTab(id) {
+            document.querySelectorAll('.tab-content').forEach(s => s.classList.remove('active'));
+            document.querySelectorAll('.nav-btn').forEach(b => b.classList.remove('active'));
+            document.getElementById(id).classList.add('active');
+            event.currentTarget.classList.add('active');
+        }
+
+        document.addEventListener('mousemove', (e) => {
+            const blur = document.querySelector('.cursor-blur');
+            blur.style.left = e.pageX + 'px';
+            blur.style.top = e.pageY + 'px';
+        });
+    </script>
+</body>
